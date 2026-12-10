@@ -1,5 +1,5 @@
 {% set name = "pylibacl" %}
-{% set version = "0.7.3" %}
+{% set version = "0.8.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 9d9ffb580e0c582d5de598087f75f6940458b23810c615529143c61b172bf922
+  sha256: cdac1131b1a23b5f8c06525c9173967ae83113239b1a3c86404df52ae74cb02d
 
 build:
   skip: true  # [not linux]
   script: {{ PYTHON }} -m pip install . -vv
-  number: 2
+  number: 0
 
 requirements:
   build:
